@@ -1,0 +1,26 @@
+zstore-list 1
+sig f45a7cc8954e1756f460fa89737d37f4c59d5d0b6ed482a920ffc41172a4895bf4606e93d09443a901553ad462274bf09cf69155408dbe5fca8771655477cf00
+--
+number 1
+date 2026-12-31
+app draw
+name Draw
+by Zarus OS
+line Paint, edit photos, work with PDFs
+about Layers, brushes, photo tools and PDFs in one app.
+about Paint with brushes that have their own settings, shapes, gradients and text. Edit photos with curves, crop, healing and cloning. Opens and saves PNG, JPEG, BMP, OpenRaster and Photoshop files.
+about Read PDFs, find words in them, highlight and write on them, and turn, move, merge and split their pages.
+system 0.7
+licence Apache 2.0
+code https://github.com/steven21in/zdraw
+uses the files you open
+internet no
+news The first version in zStore
+news Opens PDFs: read, find words, highlight, write on them
+news Turn, move, merge and split the pages of PDFs
+shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/draw/1-photo-5bc6f7bf.png 1482907 5bc6f7bfd3267bd1c798d9669123d5beb38894c2eddaf6ce2167de216b10df2d
+shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/draw/2-paint-c96298fd.png 1716377 c96298fdef97089bc67ba758a44c26d08bafd1d520afc2a2c8e5cb83093fadd0
+shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/draw/3-pdf-9f80d1fe.png 623146 9f80d1fea216d7f0186271d195251150365add224fa60b3eecf1a4324c6e4dc9
+version 1.0.0
+file https://github.com/steven21in/zdraw/releases/download/v1.0.0/draw-1.0.0.exe 8093184 b26d125bcdbcbc2451322a9688f7c8d9db2be9d692da8e6d642dbf51f97f7e16
+interface 2
