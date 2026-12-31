@@ -1,7 +1,7 @@
 zstore-list 1
-sig f45a7cc8954e1756f460fa89737d37f4c59d5d0b6ed482a920ffc41172a4895bf4606e93d09443a901553ad462274bf09cf69155408dbe5fca8771655477cf00
+sig 9f912fe27825892ace1d74516b5caf4f5596e9c2429c035daec3c64b478c9da981db546dbd24f49ece0c972bfaab45c421ab479ca4d9d310dba53af0f5086e04
 --
-number 1
+number 2
 date 2026-12-31
 app draw
 name Draw
@@ -24,3 +24,23 @@ shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/draw/3-pd
 version 1.0.0
 file https://github.com/steven21in/zdraw/releases/download/v1.0.0/draw-1.0.0.exe 8093184 b26d125bcdbcbc2451322a9688f7c8d9db2be9d692da8e6d642dbf51f97f7e16
 interface 2
+app editor
+name Text Editor
+by Zarus OS
+line Notes, code and find in files
+about Tabs, colours for code, and search through whole folders.
+about Find and replace with plain text or patterns, and see the result before you replace. One undo takes all of it back, in every file.
+about Colours for Rust, Python, Java, Kotlin, C, C++, C#, JavaScript, Go and others. Two sides of a split window, columns of text, sorting and bookmarks.
+about Reads and writes UTF-8 and UTF-16 and keeps a file's line ends. On touch, the keyboard suggests and corrects words.
+system 0.7
+licence Apache 2.0
+code https://github.com/steven21in/zedit
+uses the files you open
+internet no
+news The first version in zStore
+shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/editor/1-code-80a97de7.png 195845 80a97de7d33e5fe970306d77b66bbdba4941feb28decd8182220a67fcd5c7d48
+shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/editor/2-replace-2d64b34e.png 217068 2d64b34e3ee9c21a604c8e81d44c4f1ef0825e0792e048a7e4718c2bd66ad3d9
+shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/editor/3-find-4bf4e024.png 101937 4bf4e024b97f42eb1a7f92cd5e05962f5aa34c3eb81478a8863904e2b9a517f1
+version 1.0.0
+file https://github.com/steven21in/zedit/releases/download/v1.0.0/editor-1.0.0.exe 2607616 77987eaf813eb96feee0b34ae7ad0b7179617b75f29c6974cd02c507d8ddf720
+interface 3
