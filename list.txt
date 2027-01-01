@@ -1,7 +1,7 @@
 zstore-list 1
-sig 51f7a6d1693c3113357bf7d8a09422fc95808519f8b538e953a110f94d74c8463d31afe0effead36a1427e4ae3458a7a7a2a235ad905a1e7e99a82d139a0fb0a
+sig bbce2c25cd17af2adabe9cab8637db9e0b546d1061eb21008e21be9a2ddd0d61c6680dfa63faa7e9ae81902f59d4678c46c33f37921c3c01adc2db16cd54be0f
 --
-number 3
+number 4
 date 2027-01-01
 app draw
 name Draw
@@ -304,3 +304,21 @@ part LGPL.TXT 26936 090f8eb6ba63e72887c1f89b009fb1656cfda02d83b6e9805b20468520a5
 part GPU/LICENSES.TXT 9322 c95d60b870945491de31f0c5143d9ff308fa73c1fc860d50e00f3a9f4348b93a 3267
 part GPU/VULKAN-1.DLL 22836736 b4e680a253581266d7568168de8affc25740733cab2fc69a7510b3a28beeca84 5717884
 interface 1
+app media
+name Music and Video
+by Zarus OS
+line Songs, albums and internet radio
+about Your music by song, album, artist and folder, with covers, playlists, favourites and a queue.
+about Plays MP3, FLAC, ALAC, Ogg Vorbis and WAV files, and internet radio stations that send MP3.
+about AAC songs and H.264 videos (most MP4 files) can't be played yet. The Video window plays AVI and MOV files with JPEG pictures.
+system 0.7
+licence Apache 2.0
+code https://github.com/steven21in/zmedia
+uses your music and video files
+internet for radio stations
+news The first version in zStore
+shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/media/1-songs-410db8dd.png 219960 410db8dd2ee5676126c330b38080c75bfa461018aac3b2668a20b458a3b24b2c
+shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/media/2-albums-2a084150.png 234307 2a084150b5e02ddbca8598a38f393b244ca080a79a203228b81af045f94035ba
+version 1.0.0
+file https://github.com/steven21in/zmedia/releases/download/v1.0.0/media-1.0.0.exe 4649984 d50b9f74ae7551964c86560ed4e21c23a7e46069a55d301336e17a928378f102
+interface 3
