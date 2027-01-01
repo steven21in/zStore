@@ -1,0 +1,10 @@
+zarus-lists 1
+sig 196c7c112336e4422493665273fe4e6dc85fe953d1cbe20df6b2a54c670cc0e274d3e535e9cfd3168a7ef1d1e2ee6d171a9472509284fa891a980776d860fd0a
+--
+number 1
+date 2027-01-01
+file THREATIP.TXT 192 38cc8fe978df6fc46aeb8c3701224c75fd28283c1b92910dfc4b28aa75bbb860 https://github.com/steven21in/zstore/releases/download/lists-1/threatip.txt
+file THREATDN.TXT 25625960 4a1c4aaf4182f823fbf2840064cd7215622d3855e934e1b11371102bcee3f381 https://github.com/steven21in/zstore/releases/download/lists-1/threatdn.txt
+file MALHASH.BIN 36448 8b3b099fd703b86d20d6fe61543529bdc8f23ebe7981464f652e322fe7af340f https://github.com/steven21in/zstore/releases/download/lists-1/malhash.bin
+file RULES.BIN 5617880 d72356f82445f04ed6b842230b84eede226a5b395b7912ed7c2f1687e35d36a0 https://github.com/steven21in/zstore/releases/download/lists-1/rules.bin
+file LISTS/LICENSES.TXT 20626 89e612eae81be8f97fca7aabb89793bd01fa06f98e7b0dc587c1c1fcb86f80da https://github.com/steven21in/zstore/releases/download/lists-1/licenses.txt
