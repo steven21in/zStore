@@ -1,7 +1,7 @@
 zstore-list 1
-sig bbce2c25cd17af2adabe9cab8637db9e0b546d1061eb21008e21be9a2ddd0d61c6680dfa63faa7e9ae81902f59d4678c46c33f37921c3c01adc2db16cd54be0f
+sig 4833a8354bc23ac9fdb013d297654ac9b79b4f29a06282b4cc910626f7c2591f6edf485f58792680b922e2e7384d23579c2644817fd7466bb94076c143d7b30f
 --
-number 4
+number 5
 date 2027-01-01
 app draw
 name Draw
@@ -321,4 +321,38 @@ shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/media/1-s
 shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/media/2-albums-2a084150.png 234307 2a084150b5e02ddbca8598a38f393b244ca080a79a203228b81af045f94035ba
 version 1.0.0
 file https://github.com/steven21in/zmedia/releases/download/v1.0.0/media-1.0.0.exe 4649984 d50b9f74ae7551964c86560ed4e21c23a7e46069a55d301336e17a928378f102
+interface 3
+app daybreak
+name Daybreak
+by Zarus OS
+line A private web browser that blocks ads and trackers
+about Blocks ads and trackers by itself, with rules of your own for each site. Private tabs leave nothing behind.
+about Bookmarks, history, downloads, find in page, saved passwords and a reading view. Tabs on top or at the side, light or dark.
+about Chromium draws the pages. Live streams, and sites with H.264 video or AAC sound, can't be played yet.
+system 0.7
+licence Apache 2.0, with Chromium (BSD)
+code https://github.com/steven21in/zdaybreak
+uses files you download or send to a site
+internet yes
+news The first version in zStore
+shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/daybreak/1-page-f882954f.png 147931 f882954f5acf067cdcb4396c5b0af13e72e7e7750e8f4c061d5ec7462f16554c
+shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/daybreak/2-site-e7db1f08.png 180339 e7db1f080f21a3b653b1801c6655c3b07a22db5c4603134971bd917b0ed60e2b
+shot https://raw.githubusercontent.com/steven21in/zstore/main/pictures/daybreak/3-look-b2b335a4.png 190525 b2b335a4507d80d2ceba405a4c963102cb198b6b931dc746389489bc55dfb346
+version 1.0.0
+pack https://github.com/steven21in/zdaybreak/releases/download/v1.0.0/daybreak-1.0.0.pack 167399970 f27d9392dcb03a55cc3681535e19554fecd0d1ac4ccfd24cbd2ba3ee64da56c4
+part BROWSER.EXE 983040 e7810ac3d7e0daea72c90673d41c19de31d347f5c97083c3e78cd81d997e2292 487813
+part ENGINE/ENGINE.EXE 250880 d33cf982d1010b8e0c93a814a21a526be586c9c65f620de8d9045fee06038b6f 109811
+part ENGINE/ADBLOCK.DLL 3978752 b349ac4ef5e3a807e63aac1b8d84b8cb1b428da34bee705522fe1ccba7c16793 1606193
+part ENGINE/DXGI.DLL 12800 76522ce4038da22aaa38a8e2c851d154a474b6cdc4be0ef3f9d43fd0de6afd1d 4789
+part ENGINE/D3DCOMPILER_47.DLL 12800 76522ce4038da22aaa38a8e2c851d154a474b6cdc4be0ef3f9d43fd0de6afd1d 4789
+part ENGINE/ADBLOCK.TXT 3816200 b3d50e93f1407408bb448576f103587a100c780e74923cf303bad7069f845d03 1285709
+part ENGINE/LICENSE.txt 1691 2e69c36a7eaa4fa153426eab635c607ea0356cbc7a68a70f42a49e8ab8eb8106 864
+part ENGINE/locales/en-US.pak 613184 08b95d96f1866a95caf8982605d4e095c475be3268582fad96549c17c6b99dbc 198673
+part ENGINE/chrome_elf.dll 2917376 b5761632ac9c8ac7a1edf4cb8c841168c31758d5e5dcfdc66dedb0f8513431cf 1365688
+part ENGINE/icudtl.dat 10824576 e1ed8f674bb8449731b79cae956042da59f9ecbd37c8d3f86586a22b4836e5b2 4597215
+part ENGINE/resources.pak 26274052 4a0aa53cd715976802d3b4ac4d59474a71d7a84d6f7b10c254afd1681cd77190 23691736
+part ENGINE/v8_context_snapshot.bin 709560 7b6b759e711d1a69d1f51f73e13662c6fc4e9282f541a3dbac9da679bdae7b44 200814
+part ENGINE/chrome_100_percent.pak 577320 42df923dacd483e9d758c04acd9de1cd7d4c702b72407419b2e24b880694e12f 555924
+part ENGINE/chrome_200_percent.pak 934850 a9ee364a709c3a7a2caf7ae70168c5ba313c8d51ba0992d3f957949b826d7d96 896786
+part ENGINE/libcef.dll 302505984 75d159c9ed66a0425742e417a9dbda917dc521f9a4275c51c6a9b1690cd23184 132393166
 interface 3
