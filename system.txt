@@ -1,0 +1,123 @@
+zarus-system 1
+sig cd4da4eca666e56385c34dced0fba02434e4af144d10e506ca314cecc2f61447ac3f4e76012e5e4afabc91f2a3f016d89e3ca25de67069af7c096aea2ebdc400
+--
+number 1
+version 0.7
+date 2027-01-02
+new One file for a USB stick to try it: write it, start from it
+new Settings > Storage: install on the SSD, next to Windows
+new Settings > Storage: remove it from the SSD again
+new Malware lists update by themselves, over Wi-Fi
+better zStore: shows how far a download is, and the time left
+fixed From a stick: keyboard and pointer no longer wait for it
+fixed Activity Monitor: no more CPU figures over 100%
+fixed Wi-Fi: a wrong password is named and never saved
+fixed Wi-Fi: a stuck chip restarts by itself
+fixed Bluetooth and Wi-Fi lists scroll: no device is cut off
+fixed Wi-Fi: networks show by themselves on a new stick
+better Wi-Fi page: a gap between the switch and the button
+better Smaller download: Windows programs are a zStore add-on
+new Settings > About > Update: new versions over Wi-Fi, signed
+new Updates can install by themselves at night (off at first)
+new The system has a new name: Zarus OS
+new Bluetooth: speakers can pair, and play the sound
+new Bluetooth speakers: their buttons and volume work here
+new A paired Bluetooth speaker reconnects when switched on
+better A camera driver that crashes no longer stops the system
+better The camera driver ends when the camera is off
+fixed Bluetooth: Add device no longer disconnects the keyboard
+fixed Pairing a speaker twice no longer blames another one
+fixed A Bluetooth scan no longer runs far longer than it says
+fixed The swap file leaves room on a nearly full drive
+new GO! menu: Force Quit for the app in front
+new zStore: apps for Zarus OS and their updates
+new zStore updates the Text Editor too
+new zStore can bring large apps, and remove apps again
+new Opening an app that isn't here offers it in zStore
+fixed No thin bar is left behind while a window is minimised
+new Draw opens PDFs: read, find words, highlight, write on them
+new Draw: turn, move, merge and split the pages of PDFs
+fixed The Bluetooth keyboard reconnects at the first key press
+better Face ID's recognition can no longer stop Zarus OS
+better Files can no longer stop Zarus OS
+better Settings can no longer stop Zarus OS
+better The heart of the system is a quarter smaller
+fixed The dock closes up when a minimised Windows program ends
+fixed Maximising or restoring a window no longer garbles it
+fixed A Bluetooth keyboard key wakes the screen at once
+fixed Graphics chip effects work again after the 3D driver update
+new Settings > Advanced: switches that needed the Terminal
+new Settings > Display > Graphics: switch each graphics chip use
+new Tap the battery: gauges, and how fast the processor may run
+better Slows down less when warm, so videos stay smoother
+better The battery panel tells when the Surface itself slows it down
+better Starts the desktop first, then the other drivers
+better Wi-Fi starts right after the desktop, not after USB
+better Bluetooth and cable network start sooner with a USB hub
+better A hanging Bluetooth or network driver can't stop the start
+better Apps' programs are read when opened, not at every start
+better The Gallery runs by itself: a crash there closes only it
+better The malware scanner runs by itself: a bad file can't crash us
+fixed A program can't move or delete Zarus OS's own files
+fixed Esc on small keyboards leaves a video's full screen
+new Windows programs can play sound, Brave included
+fixed Brave no longer hangs now and then as it starts
+fixed Firewall asks a browser once, not again for every site
+fixed Brave's pop-ups (like the Widevine offer) show instead of an empty black box
+fixed Windows programs with sound (Brave) no longer keep a processor busy in the background
+fixed A browser allowed the internet "Always" in Privacy isn't asked again by the firewall
+fixed Brave takes taps and clicks on its pages, and closes, with a pop-up showing
+fixed Brave no longer crashes when a site asks for Widevine (Netflix)
+fixed Netflix's video servers are no longer blocked as malware sites
+fixed Updates no longer stop with a red screen on big files
+new After a freeze, the screen says which part got stuck
+new A freeze after 3D programs ran ends in a restart
+pack https://github.com/steven21in/ZarusOS/releases/download/v0.7/zarus-os-0.7.pack 49604366
+file KERNEL 5946880 3fda9fd0d43e7e866fd76241aedf335cf76af154d6fafb32de77fbc74d195887
+file CAMDRV/CARGO.LOCK 150 fab21a709b8bb8ecd552be2515fcc75639f8dba7fbae38936a356dc37edaa4cf
+file CAMDRV/CONFIG.TOML 320 65e7341b98b98f622e76292e20e90e62a2920fd38e8953aaf14cae6f5bce4574
+file CAMDRV/CARGO.TOML 357 1d0a8e9a8acd8a3491ca35a135f33e5f63588f2f1a9f16fe7ca089dad5880cb7
+file MODELS/README.TXT 529 fb8193169a9350d1831fb64029c5c4c91021ec00ae3dcf3d762829da611984ac
+file MODELS/YUNET.TXT 1085 c83b8120c50ccbd4c4f96edf53141bdd566ebb8f8e9227e415326aa1b1aba958
+file TRACKERS.TXT 1927 d56c5d62b837ecffa7a15f6d795a9e61b89de6ef8a808bed7ecff4395c30a1bf
+file BTNVM.BIN 1998 9ee2cff5bd51523b65c941b72ecf05a8b5e7b9e280c79fa08c70ade7205088a5
+file CAMDRV/PRETEND.RS 2345 41029cfc1507f9c92e023f817c758a0ae2768dc024cb20d3ead36fb1197143e8
+file CAMDRV/MAIN.RS 2568 ca044789775b4c6e0c56077fd7b1572339784176c7a36c22f12d99194c92d1fb
+file CAMDRV/README.TXT 2879 076251a2217e9ea7da3e83d817b99560f35082e1462939a01767a39c0dc8d1cc
+file CAMDRV/CAMLINK.RS 5620 5a39560781f61f197b0f42f4200ff432ac98919a81563cb8f562d9f82277988f
+file ANIM.BIN 6674 9217378b4e7a1d67da2b1f7453015756534a20ae14e16c44111b931fbdd61af5
+file CAMDRV/SYS.RS 6740 2e44c6e13dcb8ec32923633942ef935423a7019ca4e10354f433c7bd46f042c3
+file WIFIBRD.BIN 8124 1a8d225818b46986fc4f615594fbe448fa820618590d6902c8f844bb37cda667
+file STARTER.EFI 9216 451bd9ae3b2801d80dea8959e436eeba0e4e2f39b74289c6f7f92a7a20d40a14
+file CAMDRV/DRIVER.RS 9423 c9fc66abbc5b96c750de90b8bdf3ecbfcbbc2ccd843104eca93b19c80eee6b3f
+file CAMDRV/RECEIVER.RS 9595 40a71ef1ac3f129b105fb33e45e46487e265fa016fc2587f1b7d0e2356d60ebd
+file LICENSE.TXT 11358 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+file MODELS/SFACE.TXT 11358 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+file NOTICE.TXT 13514 f5e56fbd4bc4d9f4a69727ecfe172ab494fd7593491b2d4b2a4869df7a58fcaf
+file CAMDRV/COPYING.TXT 18011 e6d6a009505e345fe949e1310334fcb0747f28dae2856759de102ab66b722cb4
+file CAMDRV/CHIPS.RS 31056 e6d9186831a5d82706fb5bc47bc06885769eb87c7a282e70ed6fea558fe87b79
+file CAMDRV.EXE 35328 40bebf361f9945c79ed662c6d88da854023fb4a208c67dfc10377970f764b175
+file FACEID.EXE 58880 97bf06fe53df6899eacedb362b41014d4aa90738daaf6052f85ac47bc2a5d312
+file BTPATCH.BIN 68644 f0d15f6d7c4ce17270c951287222699c0909bea9028ecb84d2e8be6fa364691e
+file USER32.DLL 85504 f11da4996422c8206ccd47d0ba3c23d75f1181caa2e081b514ecc6fa49d9f1a8
+file MODELS/FACEDET.BIN 109020 fd899564ccfcbed0cc7716e0ad3580de5dce58ec1bc71e563c48f51ee5e3610b
+file MSVCRT.DLL 135680 c4745d00ba31331c53e7a9a3e84d4caca1f86efc0f922508b8662f7b0b876973
+file SCANNER.EXE 166400 96c6511e16d4b9db53fb44dcd92810d5259f2cd4cb845e75266540d978b56c6c
+file CACERTS.PEM 224093 a9d23fa9b22162a0d0ae0aa828c1b1da02cba3d915092382878ec735ac3ee4f4
+file FONTS/FIGTREE.BIN 390036 41294b34dbc6b207b6181163d33789221e37b27b6707357e146389a4de967abf
+file FONTS/SOFT.BIN 396874 a467f8dcdf4d721b9a5424cac40fc551a6ce2eb7d99763d2de2f39609785491a
+file FONTS/GROTESK.BIN 405016 6ab717bbd2c528c910e080a888796460a1520604e199b509fd3eaacb76bd8836
+file FONTS/SERIF.BIN 412302 c40b50d0bbe108fb28a21d8327aa1a5a12a50f4af44ed86c3e9fbc82725e60ad
+file FONTS/NUNITO.BIN 420140 7df1572b1f39db38a2839605983955041eaa210da2ae14c3164d0e6ba7086157
+file FILES.EXE 609792 0cee9fba5b9b9c51c22ebd67b48a4be2974275e67ea2a1652ca34d9e5279f9b9
+file WIFIFW.BIN 706360 04d3bad5efa3f9fbe3ba53fd3e25fa9b0585ed227eea8111303b4e08861f979d
+file WIFIBRD2.BIN 740076 66e83dde1c9af535df1fcd17c72971a96a263357300e921b358d35a353227d60
+file CHIME.WAV 806444 e4d39b1e3f7e2ac2a01147d6dd38b05f99e91cf8d9c20d745458aea1e07cd779
+file GALLERY.EXE 1120768 3b65843b773cb14fde8e4466c449db26c3063e11500574b823cb00952e05831b
+file SETTINGS.EXE 1373184 9f32d85bb4e49733b40952e13a12079057665ec33179c345a0d3a1ac397259ee
+file UPDATER.EXE 1473536 5b58c9a197676f366f05ad24a605603c202eecf1f639274bbd5c58dea5fb19e7
+file WORDS.BIN 1716826 2f23f30b5bd247b0cc80b65ffdb026b5029cf39ccd316289ad5d0dd302d8d395
+file STORE.EXE 2085888 81cb13b46a44d4e5c54529049eac68e54ae2eca0a20bad422d8de8bd1a15fe25
+file EDITOR.EXE 2607616 77987eaf813eb96feee0b34ae7ad0b7179617b75f29c6974cd02c507d8ddf720
+file DRAW.EXE 8093696 e0f5cfc953d239763a0078ed71d1144f9dd92f129ad904f67ee98cb46c0c6313
+file MODELS/FACEREC.BIN 19260536 5cadbb48cba88634094615dc0bb888e7653c54086c2041f25ae06afeb19ee6fd
